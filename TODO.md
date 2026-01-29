@@ -1,0 +1,9 @@
+- [x] Fix title in index.html from "Planet Website" to "Plant Website"
+- [x] Correct img alt attribute in home section
+- [x] Fix typo "xlLw-2/3" to "xl:w-2/3" in about section images
+- [x] Remove duplicate "Subscribe" in footer newsletter heading
+- [x] Remove extra </div> at end of review section
+- [x] Correct animation names in tailwind.config.js: "movinfY" to "movingY"
+- [x] Verify JS functionality (code looks correct)
+- [x] Run Tailwind build (output.css exists and appears compiled)
+- [x] Test site by opening index.html
